@@ -9,12 +9,12 @@ to clarify how 3rd party messaging processing and persistence layer is going to 
 
 ### Twilio Programmable Chat abstractions list:
 
-* Services ([read more...](https://www.twilio.com/docs/api/chat/rest/services))
-* Users ([read more...](https://www.twilio.com/docs/api/chat/rest/users))
-* Channels ([read more...](https://www.twilio.com/docs/api/chat/rest/channels))
-* Members ([read more...](https://www.twilio.com/docs/api/chat/rest/members))
-* Messages ([read more...](https://www.twilio.com/docs/api/chat/rest/messages))
-* Roles ([read more...](https://www.twilio.com/docs/api/chat/rest/roles))
+* Services ([full reference](https://www.twilio.com/docs/api/chat/rest/services))
+* Users ([full reference](https://www.twilio.com/docs/api/chat/rest/users))
+* Channels ([full reference](https://www.twilio.com/docs/api/chat/rest/channels))
+* Members ([full reference](https://www.twilio.com/docs/api/chat/rest/members))
+* Messages ([full reference](https://www.twilio.com/docs/api/chat/rest/messages))
+* Roles ([full reference](https://www.twilio.com/docs/api/chat/rest/roles))
 
 ### Service.
    A Service is the top-level scope of all other resources in the Programmable Chat REST API.
